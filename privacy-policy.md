@@ -50,7 +50,7 @@ MDForge Preview（以下「本アプリ」）は、お使いの PC 上で動作�
 
 ## お問い合わせ
 
-[https://github.com/R12uK1/mdforge-support/issues](https://github.com/R12uK1/mdforge-preview-support/issues)
+[https://github.com/R12uK1/mdforge-preview-support/issues](https://github.com/R12uK1/mdforge-preview-support/issues)
 
 Issues は公開されます。個人情報や文書の内容は書き込まないでください。
 
